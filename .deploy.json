@@ -1,0 +1,74 @@
+{
+  "id": "2daec258-7679-4b4a-bc3c-ebbdfb464034",
+  "short_id": "2daec258",
+  "project_id": "915935df-6f3f-4cb8-ae8e-26311b016870",
+  "project_name": "nesamovyto-3mdash",
+  "environment": "production",
+  "url": "https://2daec258.nesamovyto-3mdash.pages.dev",
+  "created_on": "2026-07-14T17:17:13.405719Z",
+  "modified_on": "2026-07-14T17:17:13.405719Z",
+  "latest_stage": {
+    "name": "queued",
+    "started_on": null,
+    "ended_on": null,
+    "status": "idle"
+  },
+  "deployment_trigger": {
+    "type": "ad_hoc",
+    "metadata": {
+      "branch": "main",
+      "commit_hash": "",
+      "commit_message": "",
+      "commit_dirty": false
+    }
+  },
+  "stages": [
+    {
+      "name": "queued",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    },
+    {
+      "name": "initialize",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    },
+    {
+      "name": "clone_repo",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    },
+    {
+      "name": "build",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    },
+    {
+      "name": "deploy",
+      "started_on": null,
+      "ended_on": null,
+      "status": "idle"
+    }
+  ],
+  "build_config": {
+    "build_command": null,
+    "destination_dir": null,
+    "build_caching": null,
+    "root_dir": null,
+    "web_analytics_tag": null,
+    "web_analytics_token": null
+  },
+  "env_vars": {},
+  "compatibility_date": "2026-07-14",
+  "compatibility_flags": [],
+  "build_image_major_version": 3,
+  "usage_model": null,
+  "aliases": null,
+  "is_skipped": false,
+  "production_branch": "main",
+  "uses_functions": null
+}
